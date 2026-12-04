@@ -1,0 +1,8 @@
+{
+  "name": "Pitasan - Farm Fresh Groceries",
+  "description": "Freshness to your table. Farm fresh groceries, vegetables, fruits, weekly deals, and recipes for a healthier you.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
